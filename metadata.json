@@ -1,0 +1,6 @@
+{
+  "name": "Apartment Hunt Companion",
+  "description": "Your AI assistant for tracking listings, landlords, and managing housing vouchers easily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
